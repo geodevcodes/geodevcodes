@@ -18,10 +18,10 @@ Experienced Software Developer with 5+ years of expertise in building intuitive,
 
 ## Projects I’ve Developed:
 
-- [Avwings (Mobile App)](https://play.google.com/store/apps/details?id=com.geodevcode.avwings) : Airline management system for flight operations, bookings, and passenger management.
+- [Avwings (Mobile App)](https://www.avwings.com/) : Airline management system for flight operations, bookings, and passenger management.
 - [Geomatic Connect](https://www.geomaticconnect.work/) : SaaS job portal connecting Geomatics students with internship and SIWES opportunities.
+- [Ar-Rashad Academy](https://www.ar-rashad.app/) : Learning web & mobile application for Muslim kids and adults to study Arabic and Islamic studies.
 - [Incite360](https://geodevcodes.vercel.app/en/projects/ai-powered-incite360) : AI-powered survey platform for collecting and analyzing customer feedback in real time.
-- [Ar-rashad LMS (Mobile App)](https://play.google.com/store/apps/details?id=com.geodevcode.rashad) : Learning app for Muslim kids and adults to study Arabic and Islamic studies.
 - [Alive Home](https://www.alivehome.co/) : AI-driven real estate platform for verified listings, fair valuations, and smart home matching.
 
 ---
